@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&lines=ESTUDANTE+DE+ADS;SITES+%26+AUTOMA%C3%87%C3%95ES+COM+IA;TYPESCRIPT+%7C+REACT+%7C+NEXT.JS;APRENDO+TESTANDO" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&lines=UM+LOUCO+DEV;SITES+%26+AUTOMA%C3%87%C3%95ES+COM+IA;TYPESCRIPT+%7C+REACT+%7C+NEXT.JS;APRENDO+TESTANDO" alt="Texto animado" />
 </div>
 
 ---
